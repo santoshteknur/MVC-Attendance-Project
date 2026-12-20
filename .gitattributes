@@ -1,0 +1,12 @@
+# Bundled frontend libraries and restored dependencies
+/Scripts/jquery-*.js linguist-vendored
+/Scripts/jquery.validate*.js linguist-vendored
+/Scripts/bootstrap*.js linguist-vendored
+/Scripts/modernizr-*.js linguist-vendored
+/Content/bootstrap*.css linguist-vendored
+**/packages/** linguist-vendored
+
+# Local build and IDE outputs
+**/obj/** linguist-generated
+**/bin/** linguist-generated
+**/.vs/** linguist-generated
